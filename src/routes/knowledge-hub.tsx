@@ -10,6 +10,8 @@ export const Route = createFileRoute("/knowledge-hub")({
       { name: "description", content: "Artigos, relatórios e estudos sobre governança, ética, regulamentação e práticas em Inteligência Artificial." },
       { property: "og:title", content: "Publicações — IGOV.IA" },
       { property: "og:description", content: "Conteúdos sobre governança, ética, regulamentação e práticas em Inteligência Artificial." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: PublicacoesPage,
