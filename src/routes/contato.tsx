@@ -11,6 +11,8 @@ export const Route = createFileRoute("/contato")({
       { name: "description", content: "Fale com o Instituto de Governança em Inteligência Artificial." },
       { property: "og:title", content: "Contato — IGOV.IA" },
       { property: "og:description", content: "Entre em contato com o IGOV.IA para projetos, parcerias ou diagnósticos." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: ContatoPage,

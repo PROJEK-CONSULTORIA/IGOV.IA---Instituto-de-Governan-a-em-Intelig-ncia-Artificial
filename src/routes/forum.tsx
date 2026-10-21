@@ -9,6 +9,8 @@ export const Route = createFileRoute("/forum")({
       { name: "description", content: "Encontros, painéis e capacitações do Instituto de Governança em Inteligência Artificial." },
       { property: "og:title", content: "Eventos — IGOV.IA" },
       { property: "og:description", content: "Agenda de eventos, workshops e capacitações do IGOV.IA." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: EventosPage,

@@ -139,7 +139,7 @@ function SolucoesPage() {
                 {note && <p className="mt-5 border-t border-border/60 pt-4 text-xs leading-relaxed text-muted-foreground">{note}</p>}
                 <div className="mt-auto pt-6">
                   <Button asChild variant="link" className="h-auto whitespace-normal p-0 text-left">
-                    {integrated ? <a href="#jornada-adocao">{cta}<ArrowRight aria-hidden="true" /></a> : <Link to="/contato">{cta}<ArrowRight aria-hidden="true" /></Link>}
+                    {integrated ? <a href="#jornada-adocao">{cta}<ArrowRight aria-hidden="true" /></a> : cta === "Falar com Especialista" ? <a href="https://wa.me/5571988419093" target="_blank" rel="noopener noreferrer">{cta}<ArrowRight aria-hidden="true" /></a> : <Link to="/contato">{cta}<ArrowRight aria-hidden="true" /></Link>}
                   </Button>
                 </div>
               </article>
@@ -180,7 +180,7 @@ function SolucoesPage() {
           <p className="mt-5 max-w-2xl leading-relaxed text-muted-foreground">Identifique seu nível de maturidade, descubra oportunidades e construa um plano de evolução alinhado à estratégia da sua organização.</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button asChild size="lg" className="rounded-full px-6"><Link to="/contato">Solicitar Diagnóstico <ArrowRight aria-hidden="true" /></Link></Button>
-            <Button asChild variant="outline" size="lg" className="rounded-full px-6"><Link to="/contato">Falar com Nossa Equipe <ArrowRight aria-hidden="true" /></Link></Button>
+            <Button asChild variant="outline" size="lg" className="rounded-full px-6"><a href="https://wa.me/5571988419093" target="_blank" rel="noopener noreferrer">Falar com Nossa Equipe <ArrowRight aria-hidden="true" /></a></Button>
           </div>
         </div>
       </section>
