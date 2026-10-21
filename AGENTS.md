@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep executive workshop duration, program and planning horizons in a browser-safe content module shared by Soluções and its rule tests, so the displayed commercial offer stays aligned with validated data.

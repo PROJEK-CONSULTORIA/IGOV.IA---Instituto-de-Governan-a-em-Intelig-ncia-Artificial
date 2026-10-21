@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, BadgeCheck, Bot, ChartNoAxesCombined, ClipboardCheck, Compass, GraduationCap, Layers, ListChecks, RefreshCw, Rocket, Route as RouteIcon, Search, Settings, Target, TrendingUp } from "lucide-react";
 import { PageShell } from "@/components/PageShell";
 import { Button } from "@/components/ui/button";
+import { executiveWorkshop } from "@/content/solutions-workshop";
 
 export const Route = createFileRoute("/solucoes")({
   head: () => ({
@@ -17,12 +18,12 @@ export const Route = createFileRoute("/solucoes")({
   component: SolucoesPage,
 });
 
-const workshop = [
-  { title: "Dia 1 — AI Literacy", description: "Fundamentos, oportunidades e limitações da IA." },
-  { title: "Dia 2 — Governance Literacy", description: "Ética, riscos, responsabilidades e governança." },
-  { title: "Dia 3 — Diagnóstico de Maturidade", description: "Avaliação do cenário atual, lacunas e oportunidades." },
-  { title: "Dia 4 — Roadmap", description: "Planejamento de iniciativas para 3, 6, 12 e 24 meses." },
-];
+const workshop = executiveWorkshop.days.map((day, index) => ({
+  title: `Dia ${index + 1} — ${day.topic}`,
+  description: day.topic === "Roadmap"
+    ? `${day.description} para ${executiveWorkshop.roadmapMonths.slice(0, -1).join(", ")} e ${executiveWorkshop.roadmapMonths.at(-1)} meses.`
+    : day.description,
+}));
 
 const solucoes = [
   {
