@@ -130,9 +130,6 @@ function Index() {
     <PageShell transparentHeader>
       {/* Hero */}
       <section className="relative flex min-h-[calc(100svh-4rem)] items-center overflow-hidden border-b border-border/60">
-        <Parallax speed={0.05} className="pointer-events-none absolute inset-0">
-        </Parallax>
-
         <div className="relative mx-auto grid w-full max-w-7xl items-center gap-14 px-4 pb-24 pt-36 sm:px-6 lg:grid-cols-[1.4fr_0.6fr] lg:px-8 lg:pb-32 lg:pt-40">
           <div>
             <Reveal>
@@ -318,8 +315,6 @@ function Index() {
 
       {/* Framework */}
       <section id="framework" className="relative flex min-h-screen items-center overflow-hidden border-t border-border/60 bg-card/20">
-        <Parallax speed={0.04} className="pointer-events-none absolute inset-0">
-        </Parallax>
         <div className="relative mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mb-14 max-w-2xl">

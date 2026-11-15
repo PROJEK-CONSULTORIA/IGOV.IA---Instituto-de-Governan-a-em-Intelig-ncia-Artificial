@@ -4,4 +4,4 @@
 
 # Identidade visual
 - [x] Apply the official white-background palette and light logo throughout the website.
-- [ ] Verify desktop/mobile presentation and navigation with the updated theme.
+- [x] Verify desktop/mobile presentation and navigation with the updated theme.
