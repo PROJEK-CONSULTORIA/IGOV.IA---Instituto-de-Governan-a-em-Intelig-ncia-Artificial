@@ -129,22 +129,14 @@ function Index() {
   return (
     <PageShell transparentHeader>
       {/* Hero */}
-      <section className="relative flex min-h-screen items-center overflow-hidden">
+      <section className="relative flex min-h-[calc(100svh-4rem)] items-center overflow-hidden border-b border-border/60">
         <Parallax speed={0.05} className="pointer-events-none absolute inset-0">
-          <div
-            aria-hidden
-            className="absolute inset-0"
-            style={{
-              background:
-                "radial-gradient(55% 55% at 18% 20%, oklch(0.74 0.18 134 / 0.20), transparent 70%), radial-gradient(45% 45% at 88% 30%, oklch(0.74 0.18 134 / 0.10), transparent 70%)",
-            }}
-          />
         </Parallax>
 
         <div className="relative mx-auto grid w-full max-w-7xl items-center gap-14 px-4 pb-24 pt-36 sm:px-6 lg:grid-cols-[1.4fr_0.6fr] lg:px-8 lg:pb-32 lg:pt-40">
           <div>
             <Reveal>
-              <p className="mb-8 inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-primary">
+              <p className="mb-8 inline-flex items-center gap-2 border-l-2 border-brand pl-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-primary">
                 IGOV.IA — INSTITUTO DE GOVERNANÇA EM INTELIGÊNCIA ARTIFICIAL
               </p>
             </Reveal>
@@ -327,13 +319,6 @@ function Index() {
       {/* Framework */}
       <section id="framework" className="relative flex min-h-screen items-center overflow-hidden border-t border-border/60 bg-card/20">
         <Parallax speed={0.04} className="pointer-events-none absolute inset-0">
-          <div
-            aria-hidden
-            className="absolute inset-0"
-            style={{
-              background: "radial-gradient(45% 45% at 80% 50%, oklch(0.74 0.18 134 / 0.12), transparent 70%)",
-            }}
-          />
         </Parallax>
         <div className="relative mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
           <Reveal>
@@ -422,12 +407,12 @@ function Index() {
       {/* Parceiros Estratégicos */}
       <Testimonials />
 
-      <section className="border-t border-border/60 bg-white">
+      <section className="border-t border-border/60 bg-background">
         <div className="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mx-auto max-w-2xl text-center">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Parceiros Estratégicos</p>
-              <h2 className="mt-4 text-3xl font-bold text-neutral-900 sm:text-4xl">
+              <h2 className="mt-4 text-3xl font-bold text-foreground sm:text-4xl">
                 Parcerias que ampliam nossa capacidade de entrega.
               </h2>
             </div>
@@ -468,7 +453,7 @@ function Index() {
       </section>
 
       {/* IGOV.IA na mídia */}
-      <section className="border-t border-border/60 bg-black">
+      <section className="border-t border-border/60 bg-background">
         <div className="mx-auto w-full max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
           <Reveal>
             <div className="mb-14 max-w-2xl">
@@ -488,7 +473,7 @@ function Index() {
                   href={n.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:bg-white/10"
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:bg-muted"
                 >
                   <div className="relative aspect-[16/9] overflow-hidden">
                     <img
@@ -497,7 +482,7 @@ function Index() {
                       loading="lazy"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <span className="absolute left-3 top-3 rounded-full bg-black/70 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-wider text-primary backdrop-blur">
+                    <span className="absolute left-3 top-3 rounded-full bg-background/95 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-wider text-primary backdrop-blur">
                       {n.category}
                     </span>
                   </div>
@@ -548,7 +533,7 @@ function Index() {
           </div>
 
           <Reveal delay={100}>
-            <div className="overflow-hidden rounded-3xl border border-primary/30 bg-gradient-to-br from-card via-card to-primary/10 p-10 transition-colors duration-500 hover:border-primary/60 sm:p-14">
+            <div className="overflow-hidden rounded-3xl border border-primary/30 bg-background p-10 transition-colors duration-500 hover:border-primary/60 sm:p-14">
               <h2 className="max-w-3xl text-3xl font-bold text-foreground sm:text-4xl">
                 Construir um futuro em que a IA seja governada com responsabilidade.
               </h2>

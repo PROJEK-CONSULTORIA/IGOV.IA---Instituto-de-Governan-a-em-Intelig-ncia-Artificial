@@ -31,22 +31,17 @@ export const Route = createFileRoute("/precos")({
 });
 
 function PlanCard({ plano }: { plano: Plano }) {
-  const dark = plano.dark;
-  const cardBase = dark
-    ? "flex h-full flex-col rounded-2xl border border-neutral-800 bg-neutral-950 p-7 text-neutral-100 shadow-[0_2px_16px_-8px_rgba(0,0,0,0.45)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_44px_-24px_rgba(0,0,0,0.55)]"
-    : plano.destaque
+  const cardBase = plano.destaque
       ? "flex h-full flex-col rounded-2xl border-2 border-primary bg-card p-7 shadow-[0_10px_40px_-24px_var(--color-primary)] transition-all duration-300 hover:-translate-y-1 lg:scale-[1.03]"
-      : "flex h-full flex-col rounded-2xl border border-border bg-card p-7 shadow-[0_2px_14px_-10px_rgba(0,0,0,0.25)] transition-all duration-300 hover:-translate-y-1 hover:border-foreground/25";
+      : "flex h-full flex-col rounded-2xl border border-border bg-card p-7 shadow-[var(--shadow-card)] transition-all duration-300 hover:-translate-y-1 hover:border-foreground/25";
 
-  const btn = dark
-    ? "mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors duration-300 hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-    : plano.destaque
+  const btn = plano.destaque
       ? "mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-colors duration-300 hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
       : plano.id === "free"
         ? "mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full border border-foreground bg-background px-6 py-3 text-sm font-semibold text-foreground transition-colors duration-300 hover:bg-foreground hover:text-background focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground"
         : "mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-foreground px-6 py-3 text-sm font-semibold text-background transition-colors duration-300 hover:bg-foreground/85 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-foreground";
 
-  const mutedText = dark ? "text-neutral-400" : "text-muted-foreground";
+  const mutedText = "text-muted-foreground";
 
   return (
     <article className={cardBase}>
@@ -58,7 +53,7 @@ function PlanCard({ plano }: { plano: Plano }) {
         <span aria-hidden className="mb-4 hidden h-[26px] lg:block" />
       )}
 
-      <h3 className={`text-xs font-semibold uppercase tracking-[0.2em] ${dark ? "text-primary" : "text-primary"}`}>
+      <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
         {plano.nome}
       </h3>
       <p className="mt-2 text-2xl font-bold">{plano.headline}</p>
@@ -84,7 +79,7 @@ function PlanCard({ plano }: { plano: Plano }) {
         {plano.beneficios.map((b) => (
           <li key={b} className="flex gap-2.5">
             <Check aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-            <span className={dark ? "text-neutral-300" : "text-foreground/85"}>{b}</span>
+            <span className="text-foreground/85">{b}</span>
           </li>
         ))}
       </ul>

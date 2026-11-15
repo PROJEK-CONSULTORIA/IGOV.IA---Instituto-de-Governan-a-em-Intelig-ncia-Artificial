@@ -190,14 +190,6 @@ function CursoPage() {
     <PageShell>
       {/* Hero */}
       <section className="relative overflow-hidden border-b border-border/60">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-70"
-          style={{
-            background:
-              "radial-gradient(60% 50% at 15% 10%, oklch(0.74 0.18 134 / 0.15), transparent 70%), radial-gradient(40% 40% at 85% 0%, oklch(0.74 0.18 134 / 0.08), transparent 70%)",
-          }}
-        />
         <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
           <nav aria-label="Breadcrumb" className="text-xs text-muted-foreground">
             <ol className="flex flex-wrap items-center gap-2">
@@ -649,13 +641,6 @@ function CursoPage() {
 
       {/* CTA final */}
       <section className="relative overflow-hidden">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background: "radial-gradient(50% 60% at 50% 20%, oklch(0.74 0.18 134 / 0.12), transparent 70%)",
-          }}
-        />
         <div className="relative mx-auto max-w-7xl px-4 py-28 text-center sm:px-6 lg:px-8">
           <Reveal>
             <Sparkles className="mx-auto h-6 w-6 text-primary" aria-hidden />

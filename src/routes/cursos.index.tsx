@@ -62,14 +62,6 @@ function CursosPage() {
           {cursos.map((c, i) => (
             <Reveal key={c.slug} delay={i * 90}>
               <article className="relative overflow-hidden rounded-3xl border border-border bg-card/50 p-8 transition-colors duration-500 hover:border-primary/50 sm:p-12">
-                <div
-                  aria-hidden
-                  className="pointer-events-none absolute inset-0 opacity-70"
-                  style={{
-                    background:
-                      "radial-gradient(45% 60% at 85% 10%, oklch(0.74 0.18 134 / 0.10), transparent 70%)",
-                  }}
-                />
                 <div className="relative">
                   <span className="inline-flex rounded-full border border-primary/40 bg-primary/10 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.2em] text-primary">
                     {c.badge}
