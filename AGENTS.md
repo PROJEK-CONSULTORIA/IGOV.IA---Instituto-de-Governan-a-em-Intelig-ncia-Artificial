@@ -10,3 +10,5 @@
 <!-- LOVABLE:END -->
 
 - Keep executive workshop duration, program and planning horizons in a browser-safe content module shared by Soluções and its rule tests, so the displayed commercial offer stays aligned with validated data.
+
+- Centralize website colors in semantic CSS tokens and share the official light-logo asset pointer across header and footer, so all pages and brand applications remain consistent.

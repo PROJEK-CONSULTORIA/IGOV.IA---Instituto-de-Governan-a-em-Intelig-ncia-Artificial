@@ -1,7 +1,7 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/igovia-logo.png.asset.json";
+import logo from "@/assets/igovia-logo-white.png.asset.json";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -34,7 +34,7 @@ export function SiteHeader() {
       className={`fixed top-0 z-50 w-full transition-[background-color,border-color,backdrop-filter] duration-500 ${
         solid
           ? "border-b border-border/60 bg-background/90 backdrop-blur-xl"
-          : "border-b border-transparent bg-transparent"
+          : "border-b border-transparent bg-background"
       }`}
     >
       <div
@@ -46,7 +46,7 @@ export function SiteHeader() {
           <img
             src={logo.url}
             alt="IGOV.IA"
-            className={`w-auto transition-[height] duration-500 ${solid ? "h-14" : "h-20"}`}
+            className={`max-w-[240px] bg-background object-contain transition-[height] duration-500 ${solid ? "h-14" : "h-20"}`}
           />
         </Link>
 
