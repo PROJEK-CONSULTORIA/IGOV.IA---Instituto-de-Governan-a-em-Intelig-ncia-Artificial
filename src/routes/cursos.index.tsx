@@ -4,6 +4,7 @@ import { PageShell, PageHero } from "@/components/PageShell";
 import { Reveal } from "@/components/motion/Reveal";
 import { EnrollButton } from "@/components/EnrollButton";
 import { cursos } from "@/content/cursos";
+import { CATALOGO_MODALIDADE, cursosCatalogo, trilhas } from "@/content/catalogo-cursos";
 
 export const Route = createFileRoute("/cursos/")({
   head: () => ({
@@ -108,6 +109,95 @@ function CursosPage() {
               </article>
             </Reveal>
           ))}
+        </div>
+      </section>
+      <section id="catalogo" className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
+        <Reveal>
+          <div className="mb-10 max-w-3xl">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+              Catálogo de Cursos Executivos
+            </span>
+            <h2 className="mt-3 text-3xl font-bold text-foreground sm:text-4xl">
+              Governança em Inteligência Artificial
+            </h2>
+            <p className="mt-3 text-muted-foreground">
+              39 cursos livres de 16 h e 20 h, organizados em sete trilhas que podem ser cursadas de
+              forma independente ou combinadas em formações completas. Público: conselheiros, C-level,
+              diretores, gerentes e líderes de negócio, jurídico, riscos, compliance, tecnologia e dados.
+            </p>
+          </div>
+        </Reveal>
+
+        <dl className="mb-10 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border bg-border sm:grid-cols-4">
+          {[
+            { v: "39", l: "Cursos" },
+            { v: "7", l: "Trilhas" },
+            { v: "676 h", l: "De conteúdo" },
+            { v: CATALOGO_MODALIDADE, l: "Modalidade" },
+          ].map((f) => (
+            <div key={f.l} className="bg-background px-5 py-4">
+              <dt className="text-lg font-semibold text-primary">{f.v}</dt>
+              <dd className="mt-1 text-xs text-muted-foreground">{f.l}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <Reveal>
+          <div className="mb-12 grid gap-4 rounded-2xl border border-border bg-card/50 p-6 text-sm text-muted-foreground sm:grid-cols-2 sm:p-8">
+            <p><strong className="text-foreground">Modalidade:</strong> todos os cursos são presenciais.</p>
+            <p><strong className="text-foreground">Carga horária:</strong> 16 h (4 módulos de 4 h) ou 20 h (5 módulos de 4 h).</p>
+            <p><strong className="text-foreground">Investimento:</strong> € 35,00 por hora-aula — cursos de 16 h: € 560,00; cursos de 20 h: € 700,00.</p>
+            <p><strong className="text-foreground">Metodologia:</strong> aulas expositivas, leituras dirigidas, estudos de caso, atividades práticas e um entregável aplicado à organização do participante.</p>
+            <p><strong className="text-foreground">Avaliação:</strong> questionários por módulo (40%) e entregável prático (60%); aprovação com nota mínima 7,0.</p>
+            <p><strong className="text-foreground">Certificação:</strong> certificado de conclusão emitido pelo IGOV.IA, com carga horária e conteúdo programático.</p>
+          </div>
+        </Reveal>
+
+        <div className="flex flex-col gap-10">
+          {trilhas.map((t) => {
+            const lista = cursosCatalogo.filter((c) => c.trilha === t.letra);
+            return (
+              <Reveal key={t.letra}>
+                <div>
+                  <div className="mb-4 border-b border-border pb-4">
+                    <span className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+                      Trilha {t.letra} · {lista.length} cursos
+                    </span>
+                    <h3 className="mt-1 text-2xl font-bold text-foreground">{t.nome}</h3>
+                    <p className="mt-1 text-sm text-muted-foreground">
+                      <strong className="text-foreground">Público-alvo:</strong> {t.publico}
+                    </p>
+                  </div>
+                  <div className="grid gap-3">
+                    {lista.map((c) => (
+                      <details key={c.codigo} className="group rounded-xl border border-border bg-card/40 px-5 py-4 open:border-primary/50">
+                        <summary className="grid cursor-pointer list-none grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
+                          <span className="min-w-0">
+                            <span className="block text-xs font-semibold text-primary">{c.codigo}</span>
+                            <span className="block font-semibold text-foreground">{c.titulo}</span>
+                          </span>
+                          <span className="shrink-0 text-right text-xs text-muted-foreground">
+                            {c.cargaHoraria}
+                            <span className="block font-semibold text-foreground">{c.investimento}</span>
+                          </span>
+                        </summary>
+                        <div className="mt-4 space-y-3 text-sm text-muted-foreground">
+                          <p>{c.ementa}</p>
+                          <p className="text-xs">
+                            Nível: {c.nivel} · Pré-requisitos: {c.preRequisitos} · Modalidade: {CATALOGO_MODALIDADE}
+                          </p>
+                        </div>
+                      </details>
+                    ))}
+                  </div>
+                </div>
+              </Reveal>
+            );
+          })}
+        </div>
+
+        <div className="mt-12 flex justify-center">
+          <EnrollButton>Quero me inscrever</EnrollButton>
         </div>
       </section>
     </PageShell>
