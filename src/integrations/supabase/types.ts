@@ -27,6 +27,7 @@ export type Database = {
           status: Database["public"]["Enums"]["content_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer_text: string
           created_at?: string
@@ -72,6 +73,7 @@ export type Database = {
           new_values: Json | null
           previous_values: Json | null
         }
+        ComputedFields: never
         Insert: {
           action: string
           actor_id?: string | null
@@ -102,6 +104,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           accepted?: boolean
           accepted_at?: string
@@ -131,6 +134,7 @@ export type Database = {
           score_snapshot: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           answer_option_id: string
           answer_text_snapshot: string
@@ -190,6 +194,7 @@ export type Database = {
           maturity_name: string
           percentage: number
         }
+        ComputedFields: never
         Insert: {
           computed_at?: string
           diagnostic_id: string
@@ -240,6 +245,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           answered_count?: number
           completed_at?: string | null
@@ -306,6 +312,7 @@ export type Database = {
           maturity_level: number
           score: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           diagnostic_id: string
@@ -353,6 +360,7 @@ export type Database = {
           position: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -384,6 +392,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -413,6 +422,7 @@ export type Database = {
           name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -438,6 +448,7 @@ export type Database = {
           slug: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           access_days: number
           created_at?: string
@@ -471,6 +482,7 @@ export type Database = {
           phone: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -512,6 +524,7 @@ export type Database = {
           status: Database["public"]["Enums"]["content_status"]
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           dimension_id: string
@@ -551,6 +564,7 @@ export type Database = {
           min_score: number
           rank: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -585,6 +599,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           diagnostic_id: string
@@ -644,6 +659,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           diagnostics_limit_snapshot: number
@@ -683,6 +699,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
