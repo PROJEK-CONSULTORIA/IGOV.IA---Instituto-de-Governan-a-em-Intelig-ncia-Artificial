@@ -1,7 +1,7 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/igovia-logo-white.png.asset.json";
+import logo from "@/assets/igovia-logo-continuous.png.asset.json";
 
 const nav = [
   { to: "/", label: "Home" },

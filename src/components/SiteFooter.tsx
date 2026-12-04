@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/igovia-logo-white.png.asset.json";
+import logo from "@/assets/igovia-logo-continuous.png.asset.json";
 
 export function SiteFooter() {
   return (
