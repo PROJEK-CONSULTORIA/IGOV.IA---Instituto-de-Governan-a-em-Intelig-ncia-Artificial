@@ -146,7 +146,6 @@ function CursosPage() {
           <div className="mb-12 grid gap-4 rounded-2xl border border-border bg-card/50 p-6 text-sm text-muted-foreground sm:grid-cols-2 sm:p-8">
             <p><strong className="text-foreground">Modalidade:</strong> todos os cursos são presenciais.</p>
             <p><strong className="text-foreground">Carga horária:</strong> 16 h (4 módulos de 4 h) ou 20 h (5 módulos de 4 h).</p>
-            <p><strong className="text-foreground">Investimento:</strong> € 35,00 por hora-aula — cursos de 16 h: € 560,00; cursos de 20 h: € 700,00.</p>
             <p><strong className="text-foreground">Metodologia:</strong> aulas expositivas, leituras dirigidas, estudos de caso, atividades práticas e um entregável aplicado à organização do participante.</p>
             <p><strong className="text-foreground">Avaliação:</strong> questionários por módulo (40%) e entregável prático (60%); aprovação com nota mínima 7,0.</p>
             <p><strong className="text-foreground">Certificação:</strong> certificado de conclusão emitido pelo IGOV.IA, com carga horária e conteúdo programático.</p>
@@ -178,7 +177,6 @@ function CursosPage() {
                           </span>
                           <span className="shrink-0 text-right text-xs text-muted-foreground">
                             {c.cargaHoraria}
-                            <span className="block font-semibold text-foreground">{c.investimento}</span>
                           </span>
                         </summary>
                         <div className="mt-4 space-y-3 text-sm text-muted-foreground">
