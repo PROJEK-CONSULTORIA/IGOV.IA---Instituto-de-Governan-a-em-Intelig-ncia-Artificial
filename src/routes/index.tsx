@@ -19,12 +19,14 @@ import {
   Lock,
   Network,
   Activity,
+  Play,
 } from "lucide-react";
 import { PageShell } from "@/components/PageShell";
 import { Reveal } from "@/components/motion/Reveal";
 import { Parallax } from "@/components/motion/Parallax";
 import { HeroStatsPanel } from "@/components/HeroStatsPanel";
 import { Testimonials } from "@/components/Testimonials";
+import { mediaItems } from "@/content/media";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -84,85 +86,6 @@ const explore = [
   { icon: Calendar, t: "AI Governance Forum", d: "Encontros e debates sobre o futuro da governança.", to: "/forum" as const },
 ];
 
-const news = [
-  {
-    title: "Governança de Inteligência Artificial: o desafio de inovar com responsabilidade em um mundo em transformação",
-    date: "25 Nov 2026",
-    category: "Artigos",
-    url: "https://tibahia.com/artigos/governanca-de-inteligencia-artificial-o-desafio-de-inovar-com-responsabilidade-em-um-mundo-em-transformacao/",
-    image: "https://tibahia.com/wp-content/uploads/2026/11/fabio-martins-ceo-da-igovia-artigo-guia-tibahia.jpg",
-  },
-  {
-    title: "AI Governance Forum fecha primeira edição em Salvador com painéis de RH, dados, startups e mídia, com segunda edição já confirmada para 2027",
-    date: "17 Nov 2026",
-    category: "Eventos",
-    url: "https://tibahia.com/eventos/ai-governance-forum-fecha-primeira-edicao-em-salvador-com-paineis-de-rh-dados-startups-e-midia-com-segunda-edicao-ja-confirmada-para-2027/",
-    image: "https://tibahia.com/wp-content/uploads/2026/11/ai-governance-forum-2026-tarde-fabio-entrevista-tibahia.jpg",
-  },
-  {
-    title: "Primeiro fórum de governança de IA da Bahia reúne tribunais, governo, indústria e empresas de tecnologia em Salvador",
-    date: "14 Nov 2026",
-    category: "Eventos",
-    url: "https://tibahia.com/eventos/primeiro-forum-de-governanca-de-ia-da-bahia-reune-tribunais-governo-industria-e-empresas-de-tecnologia-em-salvador/",
-    image: "https://tibahia.com/wp-content/uploads/2026/11/ai-governance-forum-2026-publico.jpg",
-  },
-  {
-    title: "IGOV.IA e Semantix firmam parceria comercial para expandir soluções corporativas de Inteligência Artificial",
-    date: "29 Jul 2026",
-    category: "Negócios",
-    url: "https://tibahia.com/negocios/igov-ia-e-semantix-firmam-parceria-comercial-para-expandir-solucoes-corporativas-de-inteligencia-artificial/",
-    image: "https://tibahia.com/wp-content/uploads/2026/07/parceria_empresas_ia_inteligencia-artificial_copilot.jpg",
-  },
-  {
-    title: "AI Governance Forum reunirá líderes para discutir o futuro da Governança em Inteligência Artificial",
-    date: "08 Jul 2026",
-    category: "Eventos",
-    url: "https://tibahia.com/eventos/ai-governance-forum-reunira-lideres-para-discutir-o-futuro-da-governanca-em-inteligencia-artificial/",
-    image: "https://tibahia.com/wp-content/uploads/2026/07/ai-governance-forum-770.jpg",
-  },
-  {
-    title: "IGOV.IA é selecionado para integrar o Minex Hub e contribuir com a inovação no setor de mineração baiano",
-    date: "16 Jun 2026",
-    category: "Negócios",
-    url: "https://tibahia.com/negocios/igov-ia-e-selecionado-para-integrar-o-minex-hub-e-contribuir-com-a-inovacao-no-setor-de-mineracao-baiano/",
-    image: "https://tibahia.com/wp-content/uploads/2026/06/igovia-e-selecionado-para-integrar-o-minex-hub.jpg",
-  },
-  {
-    title: "CHIP reúne CIOs baianos para debater inteligência orientada por dados e anuncia parceria com a IGOVIA",
-    date: "27 Mai 2026",
-    category: "Eventos",
-    url: "https://tibahia.com/eventos/chip-reune-cios-baianos-para-debater-inteligencia-orientada-por-dados-e-anuncia-parceria-com-a-igovia/",
-    image: "https://tibahia.com/wp-content/uploads/2026/05/chip_bulk_evento_salvador_2026_destaque.jpg",
-  },
-  {
-    title: "TRE-BA Realiza Avaliação de Maturidade em Inteligência Artificial com Framework IGOVIA",
-    date: "26 Mai 2026",
-    category: "Governo",
-    url: "https://tibahia.com/govorg/tre-ba-realiza-avaliacao-de-maturidade-em-inteligencia-artificial-com-framework-igovia/",
-    image: "https://tibahia.com/wp-content/uploads/2026/05/tre-bahia.jpg",
-  },
-  {
-    title: "IGOVIA: Plataforma Brasileira de IA Impulsiona a Governança e a Maturidade Digital nas Organizações",
-    date: "03 Mar 2026",
-    category: "Startups",
-    url: "https://tibahia.com/startups/igovia-plataforma-brasileira-de-ia-impulsiona-a-governanca-e-a-maturidade-digital-nas-organizacoes/",
-    image: "https://tibahia.com/wp-content/uploads/2026/03/igovia-fabio-martins-770.jpg",
-  },
-  {
-    title: "FIEB promove workshop sobre Governança em IA para gestores e executivos",
-    date: "10 Fev 2026",
-    category: "Eventos",
-    url: "https://tibahia.com/eventos/fieb-promove-workshop-sobre-governanca-em-ia-para-gestores-e-executivos/",
-    image: "https://tibahia.com/wp-content/uploads/2026/02/fabio-martins-e-marcone-delano-fieb.jpg",
-  },
-  {
-    title: "Fábio Martins lança segundo livro para líderes, gestores e executivos que buscam implementar governança sólida em soluções de IA nas organizações",
-    date: "06 Dez 2025",
-    category: "Mídia",
-    url: "https://tibahia.com/midia/fabio-martins-lanca-segundo-livro-para-lideres-gestores-e-executivos-que-buscam-implementar-governanca-solida-em-solucoes-de-ia-nas-organizacoes/",
-    image: "https://tibahia.com/wp-content/uploads/2025/12/fabio-martins-novo-livro-governanca-em-ia-4-770.jpg",
-  },
-];
 
 const cardClass =
   "group rounded-2xl border border-border bg-card/50 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:bg-card hover:shadow-[0_20px_50px_-30px_var(--color-primary)]";
@@ -499,12 +422,12 @@ function Index() {
                 O impacto do IGOV.IA repercutido na imprensa.
               </h2>
               <p className="mt-5 text-muted-foreground">
-                Reportagens, entrevistas e coberturas que destacam a atuação do Instituto na governança de IA.
+                Reportagens, entrevistas, vídeos e coberturas que destacam a atuação do Instituto na governança de IA.
               </p>
             </div>
           </Reveal>
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {news.map((n, i) => (
+            {mediaItems.map((n, i) => (
               <Reveal key={n.url} delay={i * 70}>
                 <a
                   href={n.url}
@@ -522,14 +445,25 @@ function Index() {
                     <span className="absolute left-3 top-3 rounded-full bg-background/95 px-3 py-1 text-[0.65rem] font-semibold uppercase tracking-wider text-primary backdrop-blur">
                       {n.category}
                     </span>
+                    {n.videoId ? (
+                      <span className="absolute inset-0 flex items-center justify-center">
+                        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-background/90 text-primary shadow-lg backdrop-blur transition-transform duration-300 group-hover:scale-110">
+                          <Play className="h-5 w-5 translate-x-0.5" />
+                        </span>
+                      </span>
+                    ) : null}
                   </div>
                   <div className="flex flex-1 flex-col p-5">
                     <div className="flex items-center justify-between">
-                      <time className="text-xs font-medium text-muted-foreground">{n.date}</time>
+                      {n.date ? (
+                        <time className="text-xs font-medium text-muted-foreground">{n.date}</time>
+                      ) : (
+                        <span className="text-xs font-medium text-muted-foreground">{n.source}</span>
+                      )}
                     </div>
                     <h3 className="mt-3 text-base font-semibold leading-snug text-foreground">{n.title}</h3>
                     <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                      Ler matéria
+                      {n.videoId ? "Assistir no YouTube" : "Ler matéria"}
                       <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                     </span>
                   </div>
