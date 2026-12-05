@@ -49,8 +49,19 @@ describe("IGOV.IA na mídia", () => {
     }
   });
 
+  test("os dois vídeos trazem a data de publicação informada", () => {
+    const datesByVideo = Object.fromEntries(
+      mediaItems
+        .filter((item) => item.videoId)
+        .map((item) => [item.videoId, item.date]),
+    );
+    expect(datesByVideo["wwK7_xw5VJc"]).toBe("12 Nov 2026");
+    expect(datesByVideo["zDUUJub4B_g"]).toBe("15 Nov 2026");
+  });
+
   test("as matérias datadas vêm da mais recente para a mais antiga", () => {
-    const dated = mediaItems.filter((item) => item.date);
+    // Os vídeos ficam em destaque no topo; a ordem cronológica vale para as matérias.
+    const dated = mediaItems.filter((item) => item.date && !item.videoId);
     const stamps = dated.map((item) => toTimestamp(item.date));
     for (let i = 1; i < stamps.length; i += 1) {
       expect(stamps[i]).toBeLessThanOrEqual(stamps[i - 1]);

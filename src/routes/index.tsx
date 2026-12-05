@@ -454,12 +454,15 @@ function Index() {
                     ) : null}
                   </div>
                   <div className="flex flex-1 flex-col p-5">
-                    <div className="flex items-center justify-between">
+                    <div className="flex items-center justify-between gap-3">
                       {n.date ? (
                         <time className="text-xs font-medium text-muted-foreground">{n.date}</time>
                       ) : (
                         <span className="text-xs font-medium text-muted-foreground">{n.source}</span>
                       )}
+                      {n.date && n.source ? (
+                        <span className="text-xs font-medium text-muted-foreground">{n.source}</span>
+                      ) : null}
                     </div>
                     <h3 className="mt-3 text-base font-semibold leading-snug text-foreground">{n.title}</h3>
                     <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-primary">
