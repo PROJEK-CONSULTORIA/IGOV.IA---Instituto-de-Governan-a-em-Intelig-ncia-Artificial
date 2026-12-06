@@ -8,4 +8,4 @@
 
 # Logomarca publicada
 - [x] Replace header/footer artwork and favicon with the uploaded official logo.
-- [ ] Verify image loading on desktop/mobile and request republication.
+- [x] Verify image loading on desktop/mobile and request republication.
