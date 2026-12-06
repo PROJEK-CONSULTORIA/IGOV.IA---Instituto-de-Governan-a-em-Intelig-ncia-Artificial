@@ -1,7 +1,7 @@
 import { Link, useRouterState } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/igovia-logo-continuous.png.asset.json";
+import { officialLogoUrl } from "@/content/brand";
 
 const nav = [
   { to: "/", label: "Home" },
@@ -44,7 +44,7 @@ export function SiteHeader() {
       >
         <Link to="/" className="flex items-center gap-2">
           <img
-            src={logo.url}
+            src={officialLogoUrl}
             alt="IGOV.IA"
             className={`max-w-[240px] bg-background object-contain transition-[height] duration-500 ${solid ? "h-14" : "h-20"}`}
           />

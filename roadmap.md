@@ -5,3 +5,7 @@
 # Identidade visual
 - [x] Apply the official white-background palette and light logo throughout the website.
 - [x] Verify desktop/mobile presentation and navigation with the updated theme.
+
+# Logomarca publicada
+- [x] Replace header/footer artwork and favicon with the uploaded official logo.
+- [ ] Verify image loading on desktop/mobile and request republication.

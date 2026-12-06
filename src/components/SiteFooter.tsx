@@ -1,12 +1,12 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/igovia-logo-continuous.png.asset.json";
+import { officialLogoUrl } from "@/content/brand";
 
 export function SiteFooter() {
   return (
     <footer className="border-t border-border/60 bg-background">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
         <div className="lg:col-span-2">
-          <img src={logo.url} alt="IGOV.IA" className="h-16 w-auto max-w-full bg-background object-contain" />
+          <img src={officialLogoUrl} alt="IGOV.IA" className="h-16 w-auto max-w-full bg-background object-contain" />
           <p className="mt-4 max-w-md text-sm text-muted-foreground">
             Instituto de Governança em Inteligência Artificial. Promovemos a adoção ética,
             segura e estratégica da IA em organizações públicas e privadas.

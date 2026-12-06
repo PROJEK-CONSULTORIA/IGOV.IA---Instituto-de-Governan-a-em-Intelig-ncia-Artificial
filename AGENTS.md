@@ -11,4 +11,4 @@
 
 - Keep executive workshop duration, program and planning horizons in a browser-safe content module shared by Soluções and its rule tests, so the displayed commercial offer stays aligned with validated data.
 
-- Centralize website colors in semantic CSS tokens and share the official light-logo asset pointer across header and footer, so all pages and brand applications remain consistent.
+- Centralize website colors in semantic CSS tokens and share the official light-logo asset pointer through a browser-safe brand module, resolving its URL against the verified Lovable published asset host because the custom domain does not serve /__l5e/assets-v1.
